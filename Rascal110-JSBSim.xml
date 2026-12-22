@@ -97,6 +97,64 @@
             <brake_group> NONE </brake_group>
             <retractable>0</retractable>
         </contact>
+        <!-- Structure contacts for the airframe. With only the wheels, a
+             flipped Rascal sinks through the ground and JSBSim diverges.
+             Positions are estimated from the span, CG and gear locations. -->
+        <contact type="STRUCTURE" name="LEFT_WING_TIP">
+            <location unit="IN">
+                <x> 36 </x>
+                <y> -55 </y>
+                <z> 5 </z>
+            </location>
+            <static_friction> 0.8 </static_friction>
+            <dynamic_friction> 0.5 </dynamic_friction>
+            <spring_coeff unit="LBS/FT"> 100 </spring_coeff>
+            <damping_coeff unit="LBS/FT/SEC"> 20 </damping_coeff>
+        </contact>
+        <contact type="STRUCTURE" name="RIGHT_WING_TIP">
+            <location unit="IN">
+                <x> 36 </x>
+                <y> 55 </y>
+                <z> 5 </z>
+            </location>
+            <static_friction> 0.8 </static_friction>
+            <dynamic_friction> 0.5 </dynamic_friction>
+            <spring_coeff unit="LBS/FT"> 100 </spring_coeff>
+            <damping_coeff unit="LBS/FT/SEC"> 20 </damping_coeff>
+        </contact>
+        <contact type="STRUCTURE" name="NOSE">
+            <location unit="IN">
+                <x> 0 </x>
+                <y> 0 </y>
+                <z> 0 </z>
+            </location>
+            <static_friction> 0.8 </static_friction>
+            <dynamic_friction> 0.5 </dynamic_friction>
+            <spring_coeff unit="LBS/FT"> 100 </spring_coeff>
+            <damping_coeff unit="LBS/FT/SEC"> 20 </damping_coeff>
+        </contact>
+        <contact type="STRUCTURE" name="CANOPY_TOP">
+            <location unit="IN">
+                <x> 25 </x>
+                <y> 0 </y>
+                <z> 10 </z>
+            </location>
+            <static_friction> 0.8 </static_friction>
+            <dynamic_friction> 0.5 </dynamic_friction>
+            <spring_coeff unit="LBS/FT"> 100 </spring_coeff>
+            <damping_coeff unit="LBS/FT/SEC"> 20 </damping_coeff>
+        </contact>
+        <contact type="STRUCTURE" name="FIN_TOP">
+            <location unit="IN">
+                <x> 70 </x>
+                <y> 0 </y>
+                <z> 15 </z>
+            </location>
+            <static_friction> 0.8 </static_friction>
+            <dynamic_friction> 0.5 </dynamic_friction>
+            <spring_coeff unit="LBS/FT"> 100 </spring_coeff>
+            <damping_coeff unit="LBS/FT/SEC"> 20 </damping_coeff>
+        </contact>
     </ground_reactions>
 
     <propulsion>
